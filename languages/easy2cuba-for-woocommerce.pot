@@ -1,0 +1,656 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Easy2Cuba for WooCommerce 1.7.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/easy2cuba-for-woocommerce\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: easy2cuba-for-woocommerce\n"
+
+msgid "Checkout built to sell from anywhere and ship to Cuba. It separates buyer and recipient, includes all 15 Cuban provinces and 168 municipalities, charges shipping by province (provinces can be switched on or off), shows the order with photos, quantities and unit prices, and works with WooCommerce payment gateways. When the payment is confirmed it emails an informative PDF with all the delivery details, with a document log, custom logo, optional SMTP and privacy tools."
+msgstr ""
+
+msgid "Sell from anywhere and deliver in Cuba"
+msgstr ""
+
+msgid "requires WooCommerce to be installed and active."
+msgstr ""
+
+msgid "Install and activate WooCommerce first (Plugins › Add New Plugin), then activate Easy2Cuba."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Cart"
+msgstr ""
+
+msgid "Details & shipping"
+msgstr ""
+
+msgid "Confirmation"
+msgstr ""
+
+msgid "Who's buying"
+msgstr ""
+
+msgid "The person paying. They can be in Cuba or abroad."
+msgstr ""
+
+msgid "Who receives in Cuba"
+msgstr ""
+
+msgid "The recipient's details and the delivery address."
+msgstr ""
+
+msgid "Order notes"
+msgstr ""
+
+msgid "Anything else: preferred time, a message for the recipient…"
+msgstr ""
+
+msgid "First names"
+msgstr ""
+
+msgid "Last names"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Your order confirmation goes here."
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "Country code"
+msgstr ""
+
+msgid "Address"
+msgstr ""
+
+msgid "John Michael"
+msgstr ""
+
+msgid "Smith Johnson"
+msgstr ""
+
+msgid "johnsmith@gmail.com"
+msgstr ""
+
+msgid "305 555 1234"
+msgstr ""
+
+msgid "1250 SW 8th St, Miami, FL 33135"
+msgstr ""
+
+msgid "Type your phone's country code and your country will show here."
+msgstr ""
+
+msgid "We don't recognize that code. Please check it."
+msgstr ""
+
+msgid "Country"
+msgstr ""
+
+msgid "Choose your country…"
+msgstr ""
+
+msgid "Choose it here, or it is set automatically when you type the phone country code."
+msgstr ""
+
+msgid "United States or Canada"
+msgstr ""
+
+msgid " or "
+msgstr ""
+
+msgid "María Elena"
+msgstr ""
+
+msgid "Rodríguez López"
+msgstr ""
+
+msgid "Mobile phone"
+msgstr ""
+
+msgid "The courier calls before arriving."
+msgstr ""
+
+msgctxt "landline"
+msgid "Landline"
+msgstr ""
+
+msgid "In case the mobile can't be reached."
+msgstr ""
+
+msgid "ID card number (Carné de identidad)"
+msgstr ""
+
+msgid "The courier asks for it on delivery."
+msgstr ""
+
+msgid "Province"
+msgstr ""
+
+msgid "Municipality"
+msgstr ""
+
+msgid "Choose the province"
+msgstr ""
+
+msgid "Choose the municipality"
+msgstr ""
+
+msgid "Choose the province first"
+msgstr ""
+
+msgid "Choose a province to see the shipping cost."
+msgstr ""
+
+msgid "Shipping to"
+msgstr ""
+
+msgid "Street and number"
+msgstr ""
+
+msgid "Calle 23 No. 456, apt 4B"
+msgstr ""
+
+msgid "Between streets"
+msgstr ""
+
+msgid "between L and M"
+msgstr ""
+
+msgid "Neighborhood (Reparto)"
+msgstr ""
+
+msgid "Vedado"
+msgstr ""
+
+msgid "Directions for the courier"
+msgstr ""
+
+msgid "House with green gates across from the park. Knock loudly."
+msgstr ""
+
+msgid "Notes"
+msgstr ""
+
+msgid "Deliver in the afternoon, after 3 pm. It's a birthday gift."
+msgstr ""
+
+msgid "Your order"
+msgstr ""
+
+msgid "Product"
+msgstr ""
+
+msgid "Subtotal"
+msgstr ""
+
+msgctxt "shipping"
+msgid "Shipping"
+msgstr ""
+
+msgid "Free"
+msgstr ""
+
+msgid "each"
+msgstr ""
+
+#. translators: %s: province name
+msgid "Shipping to %s"
+msgstr ""
+
+msgid "Total"
+msgstr ""
+
+#. translators: %s: field name
+msgid "%s is required."
+msgstr ""
+
+msgid "buyer"
+msgstr ""
+
+msgid "recipient"
+msgstr ""
+
+msgid "This field is required."
+msgstr ""
+
+msgid "Enter a valid email, for example name@gmail.com."
+msgstr ""
+
+msgid "Cuban phone numbers have 8 digits."
+msgstr ""
+
+msgid "The ID card number has 11 digits."
+msgstr ""
+
+msgid "Enter your country code next to the phone number."
+msgstr ""
+
+msgid "Choose a valid delivery province."
+msgstr ""
+
+msgid "Choose a municipality in the selected province."
+msgstr ""
+
+msgid "Delivery details in Cuba"
+msgstr ""
+
+msgid "Recipient"
+msgstr ""
+
+msgid "Mobile"
+msgstr ""
+
+msgctxt "rec_landline"
+msgid "Landline"
+msgstr ""
+
+msgid "ID card"
+msgstr ""
+
+msgid "Neighborhood"
+msgstr ""
+
+msgid "Directions"
+msgstr ""
+
+msgid "Location"
+msgstr ""
+
+msgid "General"
+msgstr ""
+
+msgid "Use the Easy2Cuba checkout"
+msgstr ""
+
+msgid "If you turn it off, your store goes back to the standard WooCommerce checkout."
+msgstr ""
+
+msgid "Full-width checkout"
+msgstr ""
+
+msgid "Uses most of the window width even if your theme has a narrower content area. Turn it off if it clashes with your theme layout."
+msgstr ""
+
+msgid "Shipping by province"
+msgstr ""
+
+msgid "The price is added to the total when the customer picks the delivery province. Enter 0 for free shipping. Disabled provinces don't appear at checkout."
+msgstr ""
+
+msgid "Set the same price for all"
+msgstr ""
+
+msgid "Apply"
+msgstr ""
+
+msgid "Enable all"
+msgstr ""
+
+msgid "Disable all"
+msgstr ""
+
+msgid "Delivery"
+msgstr ""
+
+msgid "Municipalities"
+msgstr ""
+
+msgid "Shipping cost"
+msgstr ""
+
+msgid "Save changes"
+msgstr ""
+
+msgid "Changes saved."
+msgstr ""
+
+msgid "No province is enabled: customers won't be able to choose a delivery location."
+msgstr ""
+
+#. translators: 1: year, 2: company name
+msgid "© %1$s %2$s and affiliates. All rights reserved."
+msgstr ""
+
+msgctxt "tab_ship"
+msgid "Shipping"
+msgstr ""
+
+msgid "Invoices"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid "Invoice"
+msgstr ""
+
+msgid "TEST INVOICE"
+msgstr ""
+
+msgid "No."
+msgstr ""
+
+msgid "Order"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Deliver to"
+msgstr ""
+
+msgctxt "pdf_buyer"
+msgid "Buyer"
+msgstr ""
+
+msgid "Qty"
+msgstr ""
+
+msgid "Price"
+msgstr ""
+
+msgid "Payment method"
+msgstr ""
+
+msgid "Discount"
+msgstr ""
+
+msgid "Taxes"
+msgstr ""
+
+#. translators: 1: year, 2: store name
+msgid "© %1$s %2$s. All rights reserved."
+msgstr ""
+
+#. translators: 1: invoice number, 2: order number, 3: store name
+msgid "Invoice %1$s · Order #%2$s · %3$s"
+msgstr ""
+
+msgid "[Test] "
+msgstr ""
+
+msgid "An order payment has been confirmed. The PDF invoice is attached."
+msgstr ""
+
+msgid "This is an Easy2Cuba test invoice with sample data. If you can see the attached PDF, invoice delivery works."
+msgstr ""
+
+#. translators: 1: invoice number, 2: email address
+msgid "Easy2Cuba: invoice %1$s sent to %2$s."
+msgstr ""
+
+#. translators: 1: invoice number, 2: email address
+msgid "Easy2Cuba: invoice %1$s could not be sent to %2$s. Check your WordPress email settings."
+msgstr ""
+
+msgid "PDF invoices"
+msgstr ""
+
+msgid "When an order payment is confirmed, a PDF invoice with everything the customer entered at checkout is created and sent to the email you choose. You can forward it to the courier or the owner."
+msgstr ""
+
+msgid "Send a PDF invoice when the payment is confirmed"
+msgstr ""
+
+msgid "It is sent when the order moves to \"Processing\" or \"Completed\". With cash on delivery it is sent when the order is placed."
+msgstr ""
+
+msgid "Email that receives the invoices"
+msgstr ""
+
+msgid "By default, the store admin email. You can enter several separated by commas."
+msgstr ""
+
+msgid "PDF footer"
+msgstr ""
+
+#. translators: %s: default footer text
+msgid "If left empty, this is used: %s"
+msgstr ""
+
+msgid "Invoice logo"
+msgstr ""
+
+msgid "Shown at the top of the PDF instead of the store name. Use PNG or JPG, ideally with a transparent background."
+msgstr ""
+
+msgid "No logo: the store name is used"
+msgstr ""
+
+msgid "Choose logo"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Use this logo"
+msgstr ""
+
+msgid "Invoice settings saved."
+msgstr ""
+
+msgid "Test delivery"
+msgstr ""
+
+msgid "Send a test invoice with sample data to check that it arrives and how it looks. It doesn't use an invoice number or appear in the log."
+msgstr ""
+
+msgid "Send to"
+msgstr ""
+
+msgid "Send test invoice"
+msgstr ""
+
+msgid "View test PDF"
+msgstr ""
+
+#. translators: %s: email address
+msgid "Test invoice sent to %s. Check the inbox and the spam folder."
+msgstr ""
+
+msgid "The email could not be sent. If your hosting does not send email, turn on \"Send invoices via SMTP\" above with your email account details."
+msgstr ""
+
+#. translators: %s: error message
+msgid "Reason: %s"
+msgstr ""
+
+msgid "Email delivery (SMTP)"
+msgstr ""
+
+msgid "Send invoices via SMTP"
+msgstr ""
+
+msgid "Turn it on if the test invoice does not arrive. Use your email provider's server details. With Gmail: server smtp.gmail.com, port 587, TLS security, your Gmail address and an app password."
+msgstr ""
+
+msgid "SMTP server"
+msgstr ""
+
+msgid "Port"
+msgstr ""
+
+msgid "Security"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "Username"
+msgstr ""
+
+msgid "Password"
+msgstr ""
+
+msgid "Saved. Leave empty to keep it."
+msgstr ""
+
+msgid "Sender email"
+msgstr ""
+
+msgid "Optional. With SMTP it usually has to be the same account as the username."
+msgstr ""
+
+msgid "Sender name"
+msgstr ""
+
+msgid "Defaults to your site name."
+msgstr ""
+
+msgid "Remove invoices from the log after"
+msgstr ""
+
+msgid "months"
+msgstr ""
+
+msgid "Enter 0 to keep them forever. Checked once a day. WooCommerce orders are not touched."
+msgstr ""
+
+msgid "Ask for permission to share the recipient's details"
+msgstr ""
+
+msgid "Shows a required checkbox at checkout where the buyer confirms they may share the recipient's details."
+msgstr ""
+
+msgid "I confirm the recipient has authorized me to share their details for the delivery."
+msgstr ""
+
+msgid "Recipient permission"
+msgstr ""
+
+msgid "Tick the box to confirm you may share the recipient's details."
+msgstr ""
+
+msgid "Easy2Cuba for WooCommerce"
+msgstr ""
+
+msgid "This text is suggested by the Easy2Cuba plugin. Review it and adapt it to your store before copying it to your privacy policy."
+msgstr ""
+
+msgid "Suggested text:"
+msgstr ""
+
+msgid "To deliver orders in Cuba we ask for details of the buyer (name, email, phone and address) and of the recipient (name, phone numbers, ID card number, address, province, municipality and directions for the courier). The ID card number is used at delivery to verify that the package reaches the right person."
+msgstr ""
+
+msgid "If you buy for someone else, you confirm they have authorized you to give us their details for the delivery."
+msgstr ""
+
+msgid "When the payment is confirmed, we create an informative PDF document with the order and delivery details. It is emailed to the store and may be forwarded to the person or company making the delivery in Cuba. It is not a tax invoice."
+msgstr ""
+
+msgid "We keep this data with the order for as long as needed to handle it. You can ask us for a copy of your data or for it to be erased."
+msgstr ""
+
+msgid "Enter a valid email for the test."
+msgstr ""
+
+msgid "Sent invoices"
+msgstr ""
+
+msgid "1 invoice"
+msgstr ""
+
+#. translators: %d: number of invoices
+msgid "%d invoices"
+msgstr ""
+
+msgid "No invoices have been sent yet. They are sent when an order payment is confirmed."
+msgstr ""
+
+msgctxt "th_buyer"
+msgid "Buyer"
+msgstr ""
+
+msgid "Sent to"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "View PDF"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Sure? Tap again"
+msgstr ""
+
+msgid "Invoice removed from the log."
+msgstr ""
+
+msgid "Could not be sent"
+msgstr ""
+
+msgid "‹ Newer"
+msgstr ""
+
+msgid "Older ›"
+msgstr ""
+
+msgid "About the plugin"
+msgstr ""
+
+msgid "Easy2Cuba for WooCommerce details and how to reach support."
+msgstr ""
+
+msgid "Version"
+msgstr ""
+
+msgid "Developed by"
+msgstr ""
+
+msgid "Plugin page"
+msgstr ""
+
+msgid "Website"
+msgstr ""
+
+msgid "Support"
+msgstr ""
+
+msgid "Requirements"
+msgstr ""
+
+msgid "required"
+msgstr ""
+
+msgid "Languages"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Copied"
+msgstr ""
+
+msgid "optional"
+msgstr ""
+
+msgid "Create an account?"
+msgstr ""
+
+msgid "You must be logged in to checkout."
+msgstr ""
+
+msgid "Checkout"
+msgstr ""
+
+msgid "Sorry, you are not allowed to access this page."
+msgstr ""
+
