@@ -200,6 +200,9 @@ body.e2c-wide .woocommerce:has(form.e2c-form) {
 .e2c-form .e2c-prod-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .e2c-form .e2c-prod-name { font-weight: 500; overflow-wrap: anywhere; }
 .e2c-form .e2c-qty { color: var(--e2c-muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.e2c-form .e2c-remove { flex: none; margin-left: auto; width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: var(--e2c-muted); background: transparent; border: 1px solid var(--e2c-line); text-decoration: none !important; box-shadow: none; transition: color .15s, border-color .15s, background-color .15s; }
+.e2c-form .e2c-remove:hover, .e2c-form .e2c-remove:focus-visible { color: #d8202f; border-color: #d8202f; background: #fff5f6; }
+.e2c-form tr.e2c-removing { opacity: .4; pointer-events: none; transition: opacity .15s; }
 .e2c-form .e2c-unit { font-size: 12px; color: var(--e2c-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .e2c-form table.e2c-review td.product-total { width: 1%; }
 .e2c-form .e2c-prod-text dl.variation { margin: 2px 0 0; font-size: 12px; color: var(--e2c-muted); }

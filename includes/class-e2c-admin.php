@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 class Easy2Cuba_Admin {
 
 	const SLUG          = 'easy2cuba';
-	const SUPPORT_EMAIL = 'easy2cubaforwoo@gmeti.com';
+	const SUPPORT_URL   = 'https://wordpress.org/support/plugin/easy2cuba-for-woocommerce/';
 
 	public static function init() {
 		add_action( 'admin_menu', array( __CLASS__, 'menu' ) );
@@ -657,8 +657,7 @@ class Easy2Cuba_Admin {
 				<dt><?php echo esc_html( call_user_func( $t, 'i_page' ) ); ?></dt><dd><a href="https://wordpress.org/plugins/easy2cuba-for-woocommerce/" target="_blank" rel="noopener">wordpress.org/plugins/easy2cuba-for-woocommerce</a></dd>
 				<dt><?php echo esc_html( call_user_func( $t, 'i_support' ) ); ?></dt>
 				<dd>
-					<span class="e2c-mail" id="e2c-support-mail"><?php echo esc_html( self::SUPPORT_EMAIL ); ?></span>
-					<button type="button" class="e2c-btn e2c-btn-sec e2c-small" id="e2c-copy-mail"><?php echo esc_html( call_user_func( $t, 'copy_btn' ) ); ?></button>
+					<a href="<?php echo esc_url( self::SUPPORT_URL ); ?>" target="_blank" rel="noopener">wordpress.org/support/plugin/easy2cuba-for-woocommerce</a>
 				</dd>
 				<dt><?php echo esc_html( call_user_func( $t, 'i_req' ) ); ?></dt><dd>WooCommerce 7.0+ (<?php echo esc_html( call_user_func( $t, 'req_wc' ) ); ?>) · WordPress 6.0+ · PHP 7.4+</dd>
 				<dt><?php echo esc_html( call_user_func( $t, 'i_langs' ) ); ?></dt><dd>Español, English</dd>

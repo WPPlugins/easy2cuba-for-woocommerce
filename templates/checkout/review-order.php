@@ -49,6 +49,11 @@ $easy2cuba_fee_found = false;
 								<?php endif; ?>
 								<?php echo wc_get_formatted_cart_item_data( $cart_item ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 							</span>
+							<?php
+							// Quitar el producto del pedido sin salir del checkout (sin JavaScript, el enlace lleva al carrito de WooCommerce).
+							$easy2cuba_rm_label = Easy2Cuba_I18n::t( 'remove_item' ) . ': ' . wp_strip_all_tags( $_product->get_name() );
+							?>
+							<a href="<?php echo esc_url( wc_get_cart_remove_url( $cart_item_key ) ); ?>" class="e2c-remove" data-key="<?php echo esc_attr( $cart_item_key ); ?>" aria-label="<?php echo esc_attr( $easy2cuba_rm_label ); ?>" title="<?php echo esc_attr( Easy2Cuba_I18n::t( 'remove_item' ) ); ?>"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
 						</div>
 					</td>
 					<td class="product-total">

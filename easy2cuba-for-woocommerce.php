@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Easy2Cuba for WooCommerce
  * Description:       Checkout built to sell from anywhere and ship to Cuba. It separates buyer and recipient, includes all 15 Cuban provinces and 168 municipalities, charges shipping by province (provinces can be switched on or off), shows the order with photos, quantities and unit prices, and works with WooCommerce payment gateways. When the payment is confirmed it emails an informative PDF with all the delivery details, with a document log, custom logo, optional SMTP and privacy tools.
- * Version:           1.7.2
+ * Version:           1.8.0
  * Author:            GMETI
  * Author URI:        https://gmeti.com
  * Text Domain:       easy2cuba-for-woocommerce
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'EASY2CUBA_VERSION', '1.7.2' );
+define( 'EASY2CUBA_VERSION', '1.8.0' );
 define( 'EASY2CUBA_FILE', __FILE__ );
 define( 'EASY2CUBA_PATH', plugin_dir_path( __FILE__ ) );
 define( 'EASY2CUBA_URL', plugin_dir_url( __FILE__ ) );
@@ -127,7 +127,7 @@ add_filter(
 				$meta[ $i ] = str_replace( '<a ', '<a target="_blank" rel="noopener noreferrer" ', $item );
 			}
 		}
-		$meta[] = '<a href="mailto:easy2cubaforwoo@gmeti.com" target="_blank" rel="noopener noreferrer">' . esc_html( Easy2Cuba_I18n::t( 'i_support' ) ) . '</a>';
+		$meta[] = '<a href="https://wordpress.org/support/plugin/easy2cuba-for-woocommerce/" target="_blank" rel="noopener noreferrer">' . esc_html( Easy2Cuba_I18n::t( 'i_support' ) ) . '</a>';
 		return $meta;
 	},
 	10,

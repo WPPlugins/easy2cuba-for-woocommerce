@@ -48,6 +48,7 @@ class Easy2Cuba_Checkout {
 		add_action( 'woocommerce_after_checkout_validation', array( __CLASS__, 'validate' ), 10, 2 );
 		add_filter( 'woocommerce_checkout_required_field_notice', array( __CLASS__, 'required_notice' ), 10, 3 );
 		add_action( 'woocommerce_checkout_create_order', array( __CLASS__, 'create_order' ), 10, 2 );
+		add_action( 'wc_ajax_easy2cuba_remove_item', array( __CLASS__, 'remove_item' ) );
 	}
 
 	/* ------------------------------------------------------------------ */
@@ -487,8 +488,23 @@ class Easy2Cuba_Checkout {
 				'prefixes'  => Easy2Cuba_Data::prefixes(),
 				'base'      => WC()->countries->get_base_country(),
 				'i18n'      => $i18n,
+				'remove'    => array(
+					'url'   => WC_AJAX::get_endpoint( 'easy2cuba_remove_item' ),
+					'nonce' => wp_create_nonce( 'easy2cuba_remove_item' ),
+				),
 			)
 		);
+	}
+
+	/** Quita un producto del carrito desde el resumen del checkout (petición de WooCommerce AJAX). */
+	public static function remove_item() {
+		check_ajax_referer( 'easy2cuba_remove_item', 'security' );
+		$key = isset( $_POST['key'] ) ? sanitize_text_field( wp_unslash( $_POST['key'] ) ) : '';
+		if ( '' === $key || ! WC()->cart || ! WC()->cart->get_cart_item( $key ) ) {
+			wp_send_json_error();
+		}
+		WC()->cart->remove_cart_item( $key );
+		wp_send_json_success( array( 'empty' => WC()->cart->is_empty() ) );
 	}
 
 	/* ------------------------------------------------------------------ */

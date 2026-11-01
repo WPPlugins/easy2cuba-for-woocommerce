@@ -237,5 +237,31 @@
 		$form.on( 'checkout_place_order', function () {
 			return validate();
 		} );
+
+		/* ---------- Quitar un producto desde el resumen ---------- */
+		$( document.body ).on( 'click', '.e2c-remove', function ( e ) {
+			if ( ! D.remove || ! D.remove.url ) {
+				return; // sin datos: el enlace lleva al carrito
+			}
+			e.preventDefault();
+			var $a = $( this ), href = this.href, $row = $a.closest( 'tr' );
+			if ( $row.hasClass( 'e2c-removing' ) ) {
+				return;
+			}
+			$row.addClass( 'e2c-removing' );
+			$.post( D.remove.url, { security: D.remove.nonce, key: $a.data( 'key' ) } )
+				.done( function ( r ) {
+					if ( r && r.success && r.data && r.data.empty ) {
+						window.location.reload(); // carrito vacío: WooCommerce muestra su aviso
+					} else if ( r && r.success ) {
+						$( document.body ).trigger( 'update_checkout' );
+					} else {
+						window.location.href = href;
+					}
+				} )
+				.fail( function () {
+					window.location.href = href;
+				} );
+		} );
 	} );
 } )( jQuery );

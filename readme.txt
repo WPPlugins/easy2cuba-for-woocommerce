@@ -4,7 +4,7 @@ Tags: woocommerce, checkout, cuba, shipping, delivery
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.7.2
+Stable tag: 1.8.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -98,7 +98,7 @@ Like any plugin from WordPress.org: when a new version is published, the notice 
 
 = Where do I get help? =
 
-Write to easy2cubaforwoo@gmeti.com.
+In the plugin's support forum on WordPress.org: https://wordpress.org/support/plugin/easy2cuba-for-woocommerce/
 
 == Screenshots ==
 
@@ -110,6 +110,9 @@ Write to easy2cubaforwoo@gmeti.com.
 
 == Upgrade Notice ==
 
+= 1.8.0 =
+Remove products from the order right in the checkout. Coming from the GitHub version (1.6.x)? Its settings, invoices and order details are moved to this version.
+
 = 1.7.2 =
 Small fix in the test invoice. Coming from the GitHub version (1.6.x)? Its settings, invoices and order details are moved to this version.
 
@@ -117,6 +120,10 @@ Small fix in the test invoice. Coming from the GitHub version (1.6.x)? Its setti
 Moves the settings, invoices and order details of the GitHub version (1.6.x) to this version.
 
 == Changelog ==
+
+= 1.8.0 =
+* Checkout: each product in the order summary has a button to remove it from the order without leaving the checkout.
+* Support now goes through the plugin's forum on WordPress.org.
 
 = 1.7.2 =
 * The test invoice shows the directions for the courier in the site language.

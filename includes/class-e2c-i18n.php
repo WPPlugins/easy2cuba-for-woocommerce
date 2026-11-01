@@ -95,6 +95,7 @@ class Easy2Cuba_I18n {
 			'free' => __( 'Free', 'easy2cuba-for-woocommerce' ),
 			'choose_prov' => __( 'Choose the province', 'easy2cuba-for-woocommerce' ),
 			'each' => __( 'each', 'easy2cuba-for-woocommerce' ),
+			'remove_item' => __( 'Remove from order', 'easy2cuba-for-woocommerce' ),
 			/* translators: %s: province name */
 			'fee_label' => __( 'Shipping to %s', 'easy2cuba-for-woocommerce' ),
 			'total' => __( 'Total', 'easy2cuba-for-woocommerce' ),
