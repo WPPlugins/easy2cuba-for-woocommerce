@@ -341,7 +341,7 @@ class Easy2Cuba_Invoices {
 				'reparto' => 'Vedado',
 				'mun'     => 'Plaza de la Revolución',
 				'prov'    => 'La Habana',
-				'refs'    => 'Edificio con rejas verdes frente al parque. Tocar fuerte.',
+				'refs'    => Easy2Cuba_I18n::lang() === 'es' ? 'Edificio con rejas verdes frente al parque. Tocar fuerte.' : 'Building with green gates across from the park. Knock loudly.',
 			),
 			'buyer'        => array(
 				'name'    => 'Lisandra Pérez Hernández',
