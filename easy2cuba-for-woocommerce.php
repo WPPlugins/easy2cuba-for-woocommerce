@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Easy2Cuba for WooCommerce
  * Description:       Checkout built to sell from anywhere and ship to Cuba. It separates buyer and recipient, includes all 15 Cuban provinces and 168 municipalities, charges shipping by province (provinces can be switched on or off), shows the order with photos, quantities and unit prices, and works with WooCommerce payment gateways. When the payment is confirmed it emails an informative PDF with all the delivery details, with a document log, custom logo, optional SMTP and privacy tools.
- * Version:           1.7.0
+ * Version:           1.7.1
  * Author:            GMETI
  * Author URI:        https://gmeti.com
  * Text Domain:       easy2cuba-for-woocommerce
@@ -19,13 +19,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'EASY2CUBA_VERSION', '1.7.0' );
+define( 'EASY2CUBA_VERSION', '1.7.1' );
 define( 'EASY2CUBA_FILE', __FILE__ );
 define( 'EASY2CUBA_PATH', plugin_dir_path( __FILE__ ) );
 define( 'EASY2CUBA_URL', plugin_dir_url( __FILE__ ) );
 
 require_once EASY2CUBA_PATH . 'includes/class-e2c-i18n.php';
 require_once EASY2CUBA_PATH . 'includes/class-e2c-data.php';
+require_once EASY2CUBA_PATH . 'includes/class-e2c-migrate.php';
 
 /**
  * Compatibilidad con HPOS (pedidos en tablas propias).
@@ -58,6 +59,7 @@ register_activation_hook(
 				array( 'back_link' => true )
 			);
 		}
+		Easy2Cuba_Migrate::maybe_run();
 		if ( false === get_option( Easy2Cuba_Data::OPTION ) ) {
 			add_option( Easy2Cuba_Data::OPTION, Easy2Cuba_Data::defaults() );
 		}
@@ -74,6 +76,7 @@ register_deactivation_hook(
 add_action(
 	'plugins_loaded',
 	function () {
+		Easy2Cuba_Migrate::maybe_run();
 		if ( ! class_exists( 'WooCommerce' ) ) {
 			add_action(
 				'admin_notices',

@@ -4,7 +4,7 @@ Tags: woocommerce, checkout, cuba, shipping, delivery
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.7.0
+Stable tag: 1.7.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -110,10 +110,13 @@ Write to easy2cubaforwoo@gmeti.com.
 
 == Upgrade Notice ==
 
-= 1.7.0 =
-First version on WordPress.org.
+= 1.7.1 =
+Moves the settings, invoices and order details of the GitHub version (1.6.x) to this version.
 
 == Changelog ==
+
+= 1.7.1 =
+* If you used the version from GitHub (1.6.x), its settings, invoice counter, saved invoices and order details are moved to this version automatically the first time it loads.
 
 = 1.7.0 =
 * First version on WordPress.org: updates now come from WordPress.org.
