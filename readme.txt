@@ -4,7 +4,7 @@ Tags: woocommerce, checkout, cuba, shipping, delivery
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.8.0
+Stable tag: 1.8.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -110,6 +110,9 @@ In the plugin's support forum on WordPress.org: https://wordpress.org/support/pl
 
 == Upgrade Notice ==
 
+= 1.8.1 =
+"Between streets" is now optional at checkout. Coming from the GitHub version (1.6.x)? Its settings, invoices and order details are moved to this version.
+
 = 1.8.0 =
 Remove products from the order right in the checkout. Coming from the GitHub version (1.6.x)? Its settings, invoices and order details are moved to this version.
 
@@ -120,6 +123,9 @@ Small fix in the test invoice. Coming from the GitHub version (1.6.x)? Its setti
 Moves the settings, invoices and order details of the GitHub version (1.6.x) to this version.
 
 == Changelog ==
+
+= 1.8.1 =
+* Checkout: the recipient's "Between streets" field is now optional.
 
 = 1.8.0 =
 * Checkout: each product in the order summary has a button to remove it from the order without leaving the checkout.

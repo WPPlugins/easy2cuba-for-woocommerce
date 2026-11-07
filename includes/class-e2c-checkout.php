@@ -256,7 +256,7 @@ class Easy2Cuba_Checkout {
 			'shipping_address_2'  => array(
 				'label'       => call_user_func( $t, 'between' ),
 				'placeholder' => call_user_func( $t, 'ph_between' ),
-				'required'    => true,
+				'required'    => false,
 				'class'       => array( 'form-row-first' ),
 				'priority'    => 90,
 			),
