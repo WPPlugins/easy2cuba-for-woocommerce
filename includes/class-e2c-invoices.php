@@ -152,7 +152,7 @@ class Easy2Cuba_Invoices {
 		if ( $img ) {
 			imagesavealpha( $img, true );
 			$ok = imagepng( $img, $png );
-			imagedestroy( $img );
+			if ( PHP_VERSION_ID < 80000 ) { imagedestroy( $img ); } // sin efecto desde PHP 8.0
 			if ( $ok ) {
 				return $png;
 			}
