@@ -121,7 +121,7 @@
 			if ( ! $el.length ) {
 				return;
 			}
-			var v = $.trim( $el.val() || '' );
+			var v = String( $el.val() || '' ).trim();
 			if ( ! v ) {
 				return; // Vacío: ya lo revisa la comprobación de obligatorios.
 			}
@@ -138,7 +138,7 @@
 			if ( $el.is( '#easy2cuba_phone_prefix' ) ) {
 				return;
 			}
-			var empty = ! $.trim( $el.val() || '' );
+			var empty = ! String( $el.val() || '' ).trim();
 			setError( $el, empty ? T.e_req_js : '' );
 			if ( empty && ! first ) {
 				first = $el;
