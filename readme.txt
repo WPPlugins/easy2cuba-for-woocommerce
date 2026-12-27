@@ -4,7 +4,7 @@ Tags: woocommerce, checkout, cuba, shipping, delivery
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.8.3
+Stable tag: 1.8.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -110,6 +110,9 @@ In the plugin's support forum on WordPress.org: https://wordpress.org/support/pl
 
 == Upgrade Notice ==
 
+= 1.8.4 =
+Tested with WooCommerce 11.4. Coming from the GitHub version (1.6.x)? Its settings, invoices and order details are moved to this version.
+
 = 1.8.3 =
 Tested with WordPress 7.2 and ready for jQuery 4. Coming from the GitHub version (1.6.x)? Its settings, invoices and order details are moved to this version.
 
@@ -129,6 +132,9 @@ Small fix in the test invoice. Coming from the GitHub version (1.6.x)? Its setti
 Moves the settings, invoices and order details of the GitHub version (1.6.x) to this version.
 
 == Changelog ==
+
+= 1.8.4 =
+* Tested with WooCommerce 11.4.
 
 = 1.8.3 =
 * Tested with WordPress 7.2.
